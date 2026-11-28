@@ -23,11 +23,12 @@
   align-items: flex-start;
   justify-content: flex-start;
   flex-direction: row;
-  gap: 120px;
 }
 
 .footer-social-list {
   margin-top: 16px;
+  gap: 16px;
+  justify-content: flex-start;
 }
 
 .footer-socials {
@@ -35,13 +36,26 @@
   color: #f4f4fd;
 }
 
-.social-item .footer-icon {
-  gap: 16px;
+.footer-icon {
   top: 8px;
   left: 8px;
+}
+
+.footer-link {
+  display: inline-block;
+  border-radius: 40px;
+  width: 40px;
+  height: 40px;
+
+  transition: 250ms ease-in-out;
+  transition-property: background-color;
 }
 
 .footer-link:hover,
 .footer-link:focus {
   background-color: #31d0aa;
+}
+
+.footer-left {
+  margin-right: 120px;
 }
