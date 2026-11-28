@@ -17,3 +17,23 @@
   width: 264px;
   flex-wrap: wrap;
 }
+
+.footer-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-direction: row;
+  gap: 120px;
+}
+
+.footer-socials {
+  color: #fff;
+}
+
+.social-item .footer-icon {
+  width: 24px;
+  height: 24px;
+
+  top: 8px;
+  left: 8px;
+}

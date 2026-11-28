@@ -2,6 +2,23 @@
   background-color: #2e2f42;
   padding-block: 188px;
   padding-inline: 0;
+
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(46, 47, 66, 0.7) 0%,
+      rgba(46, 47, 66, 0.7) 100%
+    ),
+    url(../images/hero/hero-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.hero-wrapper {
 }
 
 .hero-section .container {
@@ -31,8 +48,12 @@
   letter-spacing: 0.04em;
   color: #fff;
   background-color: #4d5ae5;
+
+  transition: 250ms ease-in-out;
+  transition-property: background-color, box-shadow;
 }
 .btn:hover,
 .btn:focus {
-  background: #404bbf;
+  background-color: #404bbf;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
 }
