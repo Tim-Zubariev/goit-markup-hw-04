@@ -26,6 +26,7 @@
 }
 
 .decor {
+  position: relative;
   height: 112px;
   display: flex;
   justify-content: center;
@@ -45,6 +46,7 @@
 }
 
 .features-icons {
-  width: 64px;
-  height: 64px;
+  position: absolute;
+  top: 24px;
+  left: 100px;
 }

@@ -45,8 +45,11 @@
   background: #404bbf;
 }
 
+.nav-link.current {
+  color: #404bbf;
+}
+
 .nav-link:hover,
-.nav-link:focus,
-.nav-link .current {
+.nav-link:focus {
   color: #404bbf;
 }
