@@ -1,0 +1,43 @@
+.portfolio-section {
+  padding-block: 120px;
+  padding-inline: 0;
+}
+
+.portfolio-section .container {
+}
+
+.portfolio-title {
+  margin-bottom: 72px;
+}
+
+.portfolio-list {
+  display: flex;
+  column-gap: 24px;
+  row-gap: 48px;
+  flex-wrap: wrap;
+}
+.portfolio-item {
+  max-width: 360px;
+  width: calc((100% - 24px * 2) / 3);
+}
+.portfolio-img {
+  display: block;
+  max-width: 100%;
+}
+.portfolio-subtitle {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
+.portfolio-text {
+}
+
+.portfolio-card-container {
+  border-bottom: 1px solid #e7e9fc;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
+  padding-block: 32px;
+  padding-inline: 16px;
+}
